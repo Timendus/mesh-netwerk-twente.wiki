@@ -1,4 +1,8 @@
+De hardware op deze pagina is met succes getest door mensen in de Telegram groep.
+
 # Heltec v4 build
+
+Maximaal zendvermogen, betaalbaar
 
 - [Heltec v4](https://heltec.org/project/wifi-lora-32-v4/)
 - Signal booster
@@ -7,9 +11,15 @@
 
 # Station G2
 
+Maximaal zendvermogen, degelijk
+
 - Station G2
 - Cavity filter
 - Antenne
+
+# Geteste signal boosters
+
+- [Two-way 868Mhz LoRa Signal Booster](https://a.aliexpress.com/_Ew84oXS)
 
 # Geteste cavity filters
 
@@ -17,4 +27,5 @@
 
 # Geteste antennes
 
-- 
+- [5dBi knikantennes](https://www.amazon.de/-/nl/dp/B0F8VBW7J6/ref=pd_aw_subss_hxwPER_sspa_mw_detail_m_sccl_2_5/258-2353175-7236607?pd_rd_r=62be6472-67a2-4aff-bb68-29d00ec865dc&pd_rd_wg=fsI6x&pd_rd_w=K37jl&pd_rd_i=B0F8VBW7J6&psc=1)
+- [2.5dBi knikantenne die er verdacht veel op lijkt](https://webshop.ideetron.nl/SDD21-868-SMA)
