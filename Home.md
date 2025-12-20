@@ -1,6 +1,6 @@
 Hallo! 👋 
 
-Hier verzamelen we tips en tricks voor Mesh netwerken op 868Mhz.
+Hier verzamelen we tips en tricks voor LoRa Mesh netwerken op 868Mhz.
 
 - [Hardware voor repeater nodes](Hardware-voor-repeater-nodes)
 - [Instellingen voor MeshCore nodes](Instellingen-voor-MeshCore-nodes)
