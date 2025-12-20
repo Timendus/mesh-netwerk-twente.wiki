@@ -14,7 +14,7 @@ Helaas heb je om dat te meten een apparaatje en een beetje handigheid nodig, en 
 
 Naast de SWR is ook het aantal dBi van de antenne van belang. Dit is een waarde voor de mate waarin de antenne het signaal "buigt" van een bol naar een pannenkoek. Onderstaand plaatje legt dat beter uit. Een hogere dBi is niet persé beter dan een lagere dBi. Een lage SWR en een goede "line of sight" zijn betere indicatoren voor een goed signaal dan een hoge dBi.
 
-<img width="1280" height="1209" alt="image" src="https://github.com/user-attachments/assets/43958222-6bf9-41a1-b5ab-3769cbc08cf9" />
+<img src="https://github.com/user-attachments/assets/43958222-6bf9-41a1-b5ab-3769cbc08cf9" />
 
 Daarnaast heb je nog richtantennes die het signaal niet naar een pannenkoek "buigen", maar meer zoals een zaklamp in één richting. Dit soort antennes zijn erg nuttig om een lange verbinding te maken, bijvoorbeeld wanneer je in een omgeving zonder andere nodes woont en één goede router wilt bereiken die jou kan aansluiten op de rest van de mesh.
 
