@@ -4,7 +4,7 @@ De hardware op deze pagina is met succes getest door mensen in de Telegram groep
 
 Maximaal zendvermogen, betaalbaar
 
-- [Heltec v4](https://heltec.org/project/wifi-lora-32-v4/)
+- [Heltec v4, 868Mhz 28dBm](https://heltec.org/project/wifi-lora-32-v4/) - $20
 - Signal booster
 - Cavity filter
 - Antenne
@@ -13,7 +13,7 @@ Maximaal zendvermogen, betaalbaar
 
 Maximaal zendvermogen, degelijk
 
-- Station G2
+- [Station G2](https://shop.uniteng.com/product/meshtastic-mesh-device-station-edition/) - $109
 - Cavity filter
 - Antenne
 
