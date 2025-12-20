@@ -1,4 +1,4 @@
-De hardware op deze pagina is met succes getest door mensen in de Telegram groep.
+De hardware op deze pagina is met succes getest door mensen in de Telegram groep. De prijzen zullen wel flink fluctueren, en zijn dus alleen ter indicatie.
 
 # Heltec v4 build
 
