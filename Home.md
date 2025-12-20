@@ -1,3 +1,7 @@
 Hallo! 👋 
 
-Hier verzamelen we tips en tricks en links naar [goede hardware](Hardware-voor-repeater-nodes) voor Mesh netwerken op 868Mhz.
+Hier verzamelen we tips en tricks voor Mesh netwerken op 868Mhz.
+
+- [Hardware voor repeater nodes](Hardware-voor-repeater-nodes)
+- [Instellingen voor MeshCore nodes](Instellingen-voor-MeshCore-nodes)
+- [Instellingen voor Meshtastic nodes](Instellingen-voor-Meshtastic-nodes)
