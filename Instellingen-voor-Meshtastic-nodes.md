@@ -12,7 +12,7 @@ Wanneer je niet de exacte locatie van je nodes wilt delen vragen we je om de nau
 
 Door op de afbeelding hieronder te klikken kom je op een actuele kaart met posities van nodes. Indien jouw nodes een node kunnen bereiken die is verbonden met het Internet (groene bolletjes) kun je hier goed zien of jouw positie correct wordt doorgegeven:
 
-[<img width="1039" height="928" alt="image" src="https://github.com/user-attachments/assets/ce323950-0a26-4e0b-bc38-8397805c99e0" />
+[<img src="https://github.com/user-attachments/assets/ce323950-0a26-4e0b-bc38-8397805c99e0" />
 ](https://map.meshnet.nl/?lat=52.31897292691066&lng=366.60861968994146&zoom=11#)
 
 # Neighbour Info
