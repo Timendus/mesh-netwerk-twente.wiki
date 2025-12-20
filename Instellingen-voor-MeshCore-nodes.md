@@ -28,4 +28,5 @@ Voor repeaters (en room servers) ga je naar de "Contacts" tab op het hoofdscherm
 
 Door op de afbeelding hieronder te klikken kom je op een actuele kaart met posities van nodes:
 
-[<img width="1001" height="878" alt="image" src="https://github.com/user-attachments/assets/3088735f-2481-4690-bbbd-6d47c5ee5f5f" />](https://map.meshcore.dev/?zoom=12&lat=52.2703&lon=6.7592)
+[<img src="https://github.com/user-attachments/assets/98ca4fa1-fb90-4ee1-a147-fe7dfc873e0a" />](https://map.meshcore.dev/?zoom=12&lat=52.2703&lon=6.7592)
+
