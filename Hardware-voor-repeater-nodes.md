@@ -50,5 +50,11 @@ Totale kosten rond de €190
 
 ### Antennes
 
+#### Compact / indoor
+
 - [5dBi knikantennes](https://www.amazon.de/-/nl/dp/B0F8VBW7J6/ref=pd_aw_subss_hxwPER_sspa_mw_detail_m_sccl_2_5/258-2353175-7236607?pd_rd_r=62be6472-67a2-4aff-bb68-29d00ec865dc&pd_rd_wg=fsI6x&pd_rd_w=K37jl&pd_rd_i=B0F8VBW7J6&psc=1) - €9,34
 - [2.5dBi knikantenne die er verdacht veel op lijkt](https://webshop.ideetron.nl/SDD21-868-SMA) - €5,39 - Getest door Steven als ~1.1 SWR
+
+#### Outdoor
+
+- [3dBi Bingfu glasvezel antenne](https://www.amazon.nl/Bingfu-Glasvezel-N-Mannelijk-RPSMA-Male-verlengkabel/dp/B09B8NX27X)
