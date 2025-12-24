@@ -33,7 +33,7 @@ Met extra [Signal booster](#signal-boosters) werkt ook zeer goed, dan rond de â‚
 De Station G2 heeft een extra booster aan boord tot max 37dBm (5W). Maximaal zendvermogen, degelijk.
 
 - [Station G2](https://shop.uniteng.com/product/meshtastic-mesh-device-station-edition/) - $109
-- [Cavity filter](#cavity-filters) van sterk aan te raden
+- [Cavity filter](#cavity-filters) valt sterk aan te raden
 - [Antenne](#antennes)
 
 Totale kosten rond de â‚¬190
