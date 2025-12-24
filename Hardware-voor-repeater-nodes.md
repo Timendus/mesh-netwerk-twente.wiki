@@ -38,7 +38,7 @@ De Station G2 heeft een extra booster aan boord tot max 37dBm (5W). Maximaal zen
 
 Totale kosten rond de €190
 
-# Geteste extra apparatuur
+# Randapparatuur
 
 ### Signal boosters
 
