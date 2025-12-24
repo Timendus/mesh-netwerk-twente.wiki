@@ -58,3 +58,4 @@ Totale kosten rond de €190
 #### Outdoor
 
 - [3dBi Bingfu glasvezel antenne](https://www.amazon.nl/Bingfu-Glasvezel-N-Mannelijk-RPSMA-Male-verlengkabel/dp/B09B8NX27X)
+- [8dBi Gizont glasvezel antenne](https://a.aliexpress.com/_EJssMb6)
