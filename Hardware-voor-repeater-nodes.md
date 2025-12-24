@@ -2,26 +2,39 @@ De hardware op deze pagina is met succes getest door mensen in de Telegram groep
 
 # Beproefde builds
 
+## Solar
+
+### Seeed SenseCAP Solar
+
+22dBm vermogen, zonnepaneel, standaard met 2dBi antenne
+
+- [Seeed Studio SenseCAP Solar P1 of P1 Pro](https://www.seeedstudio.com/SenseCAP-Solar-Node-P1-for-Meshtastic-LoRa-p-6425.html) - $66,41
+- 18650 batterijen
+- Eventueel betere [antenne](#antennes)
+
+Totale kosten rond de €80
+
 ## Hoog vermogen
 
 ### Heltec v4
 
-Maximaal zendvermogen, betaalbaar
+28dBm (500mW) is het maximum toegestaan zendvermogen, en ook het vermogen dat de Heltec v4 levert. Heb je een lange antennekabel dan verlies je weer wat vermogen, en kom je daarmee misschien tekort. Afhankelijk van je situatie en je antenne wil je misschien toch iets minder hard zenden. Zie [[Tips & Tricks voor betere verbindingen]] hoe je de Heltec v4 kunt inperken of juist maximaal kunt benutten.
 
 - [Heltec v4, 868Mhz 28dBm](https://heltec.org/project/wifi-lora-32-v4/) - $20
-- Signal booster
-- Cavity filter
-- Antenne
+- [Cavity filter](#cavity-filters) valt aan te raden
+- [Antenne](#antennes)
 
-Totale kosten rond de €100
+Totale kosten rond de €80
+
+Met extra [Signal booster](#signal-boosters) werkt ook zeer goed, dan rond de €100
 
 ### Station G2
 
-Maximaal zendvermogen, degelijk
+De Station G2 heeft een extra booster aan boord tot max 37dBm (5W). Maximaal zendvermogen, degelijk.
 
 - [Station G2](https://shop.uniteng.com/product/meshtastic-mesh-device-station-edition/) - $109
-- Cavity filter
-- Antenne
+- [Cavity filter](#cavity-filters) van sterk aan te raden
+- [Antenne](#antennes)
 
 Totale kosten rond de €190
 
