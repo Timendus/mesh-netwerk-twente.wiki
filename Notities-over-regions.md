@@ -16,13 +16,13 @@ Je kunt per region, inclusief de default region `*`, instellen of je wel of niet
 
 ```
 > region get *
- * F                # De "F" hier betekent dat flooding is toegestaan
+ * F                          # De "F" hier betekent dat flooding is toegestaan
 > region denyf *
 OK
 > region get *
- *                  # Flooding is nu niet langer toegestaan
+ *                            # Flooding is nu niet langer toegestaan
 > region save
-OK                  # Vergeet niet op te slaan
+OK                            # Vergeet niet op te slaan
 ```
 
 Je repeater zal nu geen flood packets meer repeaten.
