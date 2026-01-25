@@ -44,4 +44,4 @@ OK                            # Region bestaat, maar moet nog expliciet toestemm
 OK                            # Vergeet wederom niet op te slaan
 ```
 
-Wanneer we nu in de app een region `#myregion` aanmaken, en deze activeren voor een channel, zal deze repeater berichtjes in die specifieke channel wel repeaten. Maar al repeaters in je omgeving zullen die berichtjes negeren.
+Wanneer we nu in de app een region `#myregion` aanmaken, en deze activeren voor een channel, zal deze repeater berichtjes in die specifieke channel wel repeaten. Maar alle repeaters in je omgeving zullen die berichtjes negeren.
