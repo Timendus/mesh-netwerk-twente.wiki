@@ -27,7 +27,7 @@ OK                            # Vergeet niet op te slaan
 
 Je repeater zal nu geen flood packets meer repeaten.
 
-Merk op dat `region denyf *` geen invloed heeft op paths, pings of traces. En volgens Andy Kirby in één van zijn video's zou het ook niet moeten belemmeren dat je via flood een pad vindt voor direct messages (maar dat heb ik nog niet kunnen testen).
+Merk op dat `region denyf *` geen invloed heeft op paths, pings of traces. En volgens Andy Kirby in één van zijn video's zou het ook niet moeten belemmeren dat je via flood een pad vindt voor direct messages (maar dat heb ik nog niet kunnen testen). Ik heb ook nog niet kunnen testen of het invloed heeft op flood adverts.
 
 Kortom; een repeater met deze instellingen doet effectief niet meer mee voor channels, maar wel voor ander verkeer.
 
