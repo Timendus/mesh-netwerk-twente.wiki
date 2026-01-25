@@ -51,3 +51,4 @@ Wanneer we nu in de app een region `#myregion` aanmaken, en deze activeren voor 
 - [ ] Worden Flood Adverts wel altijd gerepeat?
 - [ ] Klopt het dat gebruikers zonder de juiste region wel berichtjes ontvangen van channels/repeaters met die region?
 - [ ] Hoe werkt de hiërarchie van regions? Wat is daar het nut van?
+- [ ] Wat is het nut van een Home region? Of doet dat nog niks?
