@@ -16,13 +16,13 @@ Je kunt per region, inclusief de default region `*`, instellen of je wel of niet
 
 ```
 > region get *
- * F
+ * F                # De "F" hier betekent dat flooding is toegestaan
 > region denyf *
 OK
 > region get *
- *
+ *                  # Flooding is nu niet langer toegestaan
 > region save
-OK
+OK                  # Vergeet niet op te slaan
 ```
 
 Je repeater zal nu geen flood packets meer repeaten.
@@ -35,13 +35,13 @@ Wanneer we een eigen regio willen toevoegen en toestaan kan dat zo:
 
 ```
 > region put #myregion
-OK
+OK                            # Regions moeten in de app met een "#" beginnen
 > region allowf #myregion
-OK
+OK                            # Region bestaat, maar moet nog expliciet toestemming krijgen
 > region get #myre
- #myregion F
+ #myregion F                  # Merk op dat je niet de hele naam hoeft te typen
 > region save
-OK
+OK                            # Vergeet wederom niet op te slaan
 ```
 
 Wanneer we nu in de app een region `#myregion` aanmaken, en deze activeren voor een channel, zal deze repeater berichtjes in die specifieke channel wel repeaten. Maar al repeaters in je omgeving zullen die berichtjes negeren.
