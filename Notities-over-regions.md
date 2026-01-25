@@ -45,3 +45,9 @@ OK                            # Vergeet wederom niet op te slaan
 ```
 
 Wanneer we nu in de app een region `#myregion` aanmaken, en deze activeren voor een channel, zal deze repeater berichtjes in die specifieke channel wel repeaten. Maar alle repeaters in je omgeving zullen die berichtjes negeren.
+
+## Nog uit te zoeken
+
+- [ ] Worden Flood Adverts wel altijd gerepeat?
+- [ ] Klopt het dat gebruikers zonder de juiste region wel berichtjes ontvangen van channels/repeaters met die region?
+- [ ] Hoe werkt de hiërarchie van regions? Wat is daar het nut van?
