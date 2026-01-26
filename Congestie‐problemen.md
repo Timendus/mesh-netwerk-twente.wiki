@@ -1,3 +1,90 @@
+# Probleem analyse
+
+Door de toenemende hoeveelheid MeshCore packets worden repeaters overspoeld. Repeater nodes geven hierdoor de waarde `2` onder "Debug Flags" op de Status tab. Dat staat blijkbaar voor `ERR_EVENT_CAD_TIMEOUT`, en betekent schijnbaar dat de repeater gedurende 4 seconden niet in staat was om een bericht uit de queue te verzenden. Ook de verhouding verzenden-staat-tot-ontvangen klopt niet meer en loopt snel op. Dat wil zeggen dat een deel van de packets niet wordt gerepeat.
+
+<img alt="repeaters" src="https://github.com/user-attachments/assets/3a365c7f-f81c-42cf-ac66-88fa104005da" />
+
+De repeater links functioneert normaal (Debug Flags `0`, 2.2% repeat-loss na 3 dagen uptime), de repeater rechts heeft het beschreven probleem (Debug Flags `2`, 14% repeat-loss na 9 uur uptime).
+
+# Besproken oplossingen
+
+- Repeaters met snellere CPUs -- Onwaarschijnlijk dat dat helpt
+- Max flood hops beperken om packets buiten onze mesh te houden
+- Experimenteren met regions om te zien of we verkeer willen whitelisten -- daarover meer uitzoekwerk hieronder
+- Hopen dat MeshCore op termijn met een betere routing-strategie komt
+
+# Voorstel oplossing
+
+## Korte termijn
+
+Mijn voorstel is om twee dingen te combineren:
+
+- Als directe, defensieve en hopelijk tijdelijke maatregel: de max flood hops naar 10
+- Als eerste stap voor de lange termijn, colaboratieve oplossing: beginnen met regions toevoegen aan repeaters
+
+### Voor de max flood hops
+
+Log in op de repeater en voer dit commando uit op de "Command Line":
+
+```
+> set flood.max 10
+OK
+```
+
+Hiermee beperken we verkeer "van ver weg" en geven we nu even voorrang aan verkeer in onze eigen regio. Zodat de mesh goed blijft werken totdat we een betere oplossing hebben. Mocht dit onvoldoende zijn dan kunnen we dit advies nog bijstellen naar beneden.
+
+### Voor regions
+
+Ik stel deze regions voor om mee te beginnen:
+
+- `#twente`
+- `#overijssel`
+- `#achterhoek`
+- `#hengelo`
+- `#enschede`
+
+Log in op de repeater en voer voor elke region waarvoor je berichten door wilt sturen deze commando's uit:
+
+```
+> region put #twente
+OK
+> region allowf #twente
+OK
+```
+
+En wanneer je klaar bent met configureren:
+
+```
+> region save
+OK
+```
+
+Hiermee geef je je repeater de opdracht om berichten die deze regions hebben ingesteld door te sturen.
+
+## Middel-lange termijn
+
+Wanneer voldoende repeaters de regions hebben ingesteld in onze regio kunnen we die regions ook gaan configureren voor channels in de app. Berichtjes naar die channels worden dan alleen nog maar gerepeat door repeaters met de ingestelde regio's, waardoor andere regio's geen last meer hebben van ons lokale verkeer. Het idee is natuurlijk dat andere regio's hetzelfde doen, zodat wij ook minder last hebben van hun packets.
+
+Indien succesvol kunnen de max hops weer omhoog en/of kunnen we meer gebruikers in de regio aan.
+
+## Langere termijn
+
+Mocht dit vriendelijke noaberschap nog niet voldoende helpen èn we de max hops niet verder willen verlagen dan kunnen we verkeer zonder region geheel blokkeren uit onze mesh. Dan zou je naar een zogenaamd "whitelist" systeem gaan waarbij we alleen packets repeaten die de "juiste" regions hebben. Hopelijk is dat niet nodig.
+
+Uiteraard volgen we nauwkeurig de ontwikkelingen van MeshCore, en de aanbevelingen die zij doen. Momenteel wordt afgeraden om met een whitelist systeem te werken:
+
+> Removes the 'F'lood permission for the given region. (NOTE: at this stage NOT advised to use this on the global/legacy scope!!)
+
+Daarom hopen we dat dit niet nodig blijkt of dat MeshCore met een beter alternatief komt. De tijd zal het leren.
+
+***
+
+_Hieronder volgt meer uitzoekwerk en beschrijving van hoe regions precies werken voor de liefhebber._
+
+***
+
+# Regions
+
 Je kunt zowel op een repeater als voor een channel `regions` instellen. Berichtjes in een channel met een gegeven `region` worden alleen maar gerepeat door repeaters die ook flooding toestaan voor die specifieke `region`. Een channel kan maar één enkele region actief hebben, een repeater kan er meerdere hebben.
 
 Standaard staat de boel zo ingesteld dat repeaters maar één region hebben, genaamd `*`, waarvoor flooding is toegestaan. Channels hebben standaard geen specifieke region. Ik vermoed dat channels "zonder region" onder water dezelfde region `*` gebruiken.
