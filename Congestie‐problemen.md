@@ -6,6 +6,8 @@ Door de toenemende hoeveelheid MeshCore packets worden repeaters overspoeld. Rep
 
 De repeater links functioneert normaal (Debug Flags `0`, 2.2% repeat-loss na 3 dagen uptime), de repeater rechts heeft het beschreven probleem (Debug Flags `2`, 14% repeat-loss na 9 uur uptime).
 
+_repeat-loss percentage = 100 * (1 - (sent + duplicates) / received)_
+
 # Besproken oplossingen
 
 - Repeaters met snellere CPUs -- Onwaarschijnlijk dat dat helpt
