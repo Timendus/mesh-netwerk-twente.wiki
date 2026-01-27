@@ -39,6 +39,8 @@ Hiermee beperken we verkeer "van ver weg" en geven we nu even voorrang aan verke
 
 We hebben in overleg in de Mesh Twente Telegram groep besloten om te beginnen met één region `#ens`, in navolging van de IATA codes die al op meerdere plekken in MeshCore-land gebruikt worden.
 
+<img alt="image" src="https://github.com/user-attachments/assets/d9e022a0-ca34-486e-b599-1e22e16e34ae" />
+
 Log in op de repeater en voer deze commando's uit:
 
 ```
