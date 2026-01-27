@@ -37,7 +37,7 @@ Hiermee beperken we verkeer "van ver weg" en geven we nu even voorrang aan verke
 
 ### Voor regions
 
-We hebben in overleg in de Mesh Twente Telegram groep besloten om te beginnen met één region `#ens`, in navolging van de IATA codes die al op meerdere plekken in MeshCore land gebruikt worden.
+We hebben in overleg in de Mesh Twente Telegram groep besloten om te beginnen met één region `#ens`, in navolging van de IATA codes die al op meerdere plekken in MeshCore-land gebruikt worden.
 
 Log in op de repeater en voer deze commando's uit:
 
@@ -46,20 +46,15 @@ Log in op de repeater en voer deze commando's uit:
 OK
 > region allowf #ens
 OK
-```
-
-En wanneer je klaar bent met configureren:
-
-```
 > region save
 OK
 ```
 
-Hiermee geef je je repeater de opdracht om berichten die deze regions hebben ingesteld door te sturen.
+Hiermee geef je je repeater de opdracht om berichten die deze region hebben ingesteld door te sturen.
 
 ## Middel-lange termijn
 
-Wanneer voldoende repeaters de regions hebben ingesteld in onze regio kunnen we die regions ook gaan configureren voor channels in de app. Berichtjes naar die channels worden dan alleen nog maar gerepeat door repeaters met de ingestelde regio's, waardoor andere regio's geen last meer hebben van ons lokale verkeer. Het idee is natuurlijk dat andere regio's hetzelfde doen, zodat wij ook minder last hebben van hun packets.
+Wanneer voldoende repeaters de region hebben ingesteld in onze regio kunnen we die region ook gaan configureren voor channels in de app. Berichtjes naar die channels worden dan alleen nog maar gerepeat door repeaters in de regio, waardoor andere regio's geen last meer hebben van ons lokale verkeer. Het idee is natuurlijk dat andere regio's hetzelfde doen, zodat wij ook minder last hebben van hun packets.
 
 Indien succesvol kunnen de max hops weer omhoog en/of kunnen we meer gebruikers in de regio aan.
 
