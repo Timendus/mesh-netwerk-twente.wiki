@@ -37,20 +37,14 @@ Hiermee beperken we verkeer "van ver weg" en geven we nu even voorrang aan verke
 
 ### Voor regions
 
-Ik stel deze regions voor om mee te beginnen:
+We hebben in overleg in de Mesh Twente Telegram groep besloten om te beginnen met één region `#ens`, in navolging van de IATA codes die al op meerdere plekken in MeshCore land gebruikt worden.
 
-- `#twente`
-- `#overijssel`
-- `#achterhoek`
-- `#hengelo`
-- `#enschede`
-
-Log in op de repeater en voer voor elke region waarvoor je berichten door wilt sturen deze commando's uit:
+Log in op de repeater en voer deze commando's uit:
 
 ```
-> region put #twente
+> region put #ens
 OK
-> region allowf #twente
+> region allowf #ens
 OK
 ```
 
