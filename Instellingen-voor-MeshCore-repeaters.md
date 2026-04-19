@@ -13,7 +13,7 @@ We adviseren deze instellingen, los van de radio preset:
    * Gebruik middelgrote region voor eigen adverts: `region default nl-ov`
 5. En na **elke reboot**, synchroniseer de klok: `clock sync`
 
-Je kunt een deel van deze instellingen via de ["repeater setup" webpagina](config.meshcore.io) beheren over USB. Maar voor het meeste moet je toch inloggen via de MeshCore app met je companion node. Het standaard admin wachtwoord is "password" als je dit nog niet hebt gewijzigd.
+Je kunt een deel van deze instellingen via de ["repeater setup" webpagina](config.meshcore.io) beheren over USB. Maar voor het meeste moet je toch inloggen via de MeshCore app met je companion node. Het standaard admin wachtwoord is `password` als je dit nog niet hebt gewijzigd.
 
 Na inloggen via de MeshCore app is er onderin een tab "Command Line", waar je bovenstaande commando's in kunt voeren. Een aantal instellingen (advert intervallen, admin password, regions en de klok synchroniseren) kun je ook beheren via de "Settings" tab van de repeater.
 
