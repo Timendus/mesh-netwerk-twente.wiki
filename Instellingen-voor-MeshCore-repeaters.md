@@ -8,7 +8,7 @@ We adviseren deze instellingen:
    * Gebruik 2-byte paths voor adverts: `set path.hash.mode 1`
    * Voorkom rondzingende packets: `set loop.detect minimal`
    * Beperk je zendtijd to 10% duty cycle (wettelijk verplicht): `set dutycycle 10`
-   * Stel relevante regions in, zie regions
+   * Stel de goede regions in: [deze website](https://dashboard-elburg.f3dp.nl/#tab=region-configurator) levert je de juiste commando's als je je dorp of stad invult (de "basis" set is voldoende)
 5. Stel een veilig admin wachtwoord in: `password jouwwachtwoord` (of knop onder Settings)
 6. En na **elke reboot**, synchroniseer de klok: `clock sync` (of knop onder Settings)
 
