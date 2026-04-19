@@ -19,7 +19,9 @@ Na inloggen via de MeshCore app is er onderin een tab "Command Line", waar je bo
 
 ## De gedachte achter deze instellingen
 
-De Nederlandse mesh is behoorlijk druk. Doordat er heel veel nodes zijn die adverts verzenden en inmiddels ook behoorlijk veel gebruikers die aan het chatten zijn zitten de radiogolven regelmatig aardig vol. Dat maakt de mesh minder betrouwbaar en minder prettig in gebruik. Daarom stellen we de repeater zo in dat deze zelf weinig verkeer veroorzaakt en ook zijn best doet om nodeloos verkeer van anderen te beperken. De regions stellen mensen ook weer in staat om effectiever hun eigen verkeer te beperken.
+De Nederlandse mesh is behoorlijk druk. Doordat er heel veel nodes zijn die adverts verzenden en inmiddels ook behoorlijk veel gebruikers die aan het chatten zijn zitten de radiogolven regelmatig aardig vol. Dat maakt de mesh minder betrouwbaar en minder prettig in gebruik.
+
+Daarom stellen we de repeater zo in dat deze zelf weinig verkeer veroorzaakt en ook zijn best doet om nodeloos verkeer van anderen te beperken. De regions stellen gebruikers van onze repeater ook weer in staat om effectiever hun eigen verkeer te beperken.
 
 ## Zendvermogen van Heltec v4 nodes
 
