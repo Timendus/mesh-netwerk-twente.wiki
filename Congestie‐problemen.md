@@ -1,3 +1,5 @@
+*Document over de drukte in januari 2026 -- nu redelijk verouderd*
+
 # Probleem analyse
 
 Door de toenemende hoeveelheid MeshCore packets worden repeaters overspoeld. Repeater nodes geven hierdoor de waarde `2` onder "Debug Flags" op de Status tab. Dat staat blijkbaar voor `ERR_EVENT_CAD_TIMEOUT`, en betekent schijnbaar dat de repeater gedurende 4 seconden niet in staat was om een bericht uit de queue te verzenden. Ook de verhouding verzenden-staat-tot-ontvangen klopt niet meer en loopt snel op. Dat wil zeggen dat een deel van de packets niet wordt gerepeat.
