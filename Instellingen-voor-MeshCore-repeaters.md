@@ -1,16 +1,16 @@
 We adviseren deze instellingen:
 
 1. Gebruik de **nieuwste firmware** (minstens 1.15)
-2. Stel goede advert intervallen in:
+2. Stel een veilig admin wachtwoord in: `password jouwwachtwoord` (of knop onder Settings)
+3. Stel goede advert intervallen in:
    * Flood advert interval op minstens 50 uur: `set flood.advert.interval 50` (of knop onder Settings)
    * Zero hop interval op 240 minuten: `set advert.interval 240` (of knop onder Settings)
-3. Zet de nieuwste features aan:
+4. Zet de nieuwste features aan:
    * Gebruik 2-byte paths voor adverts: `set path.hash.mode 1`
    * Voorkom rondzingende packets: `set loop.detect minimal`
    * Beperk je zendtijd to 10% duty cycle (wettelijk verplicht): `set dutycycle 10`
    * Stel de goede regions in: [deze website](https://dashboard-elburg.f3dp.nl/#tab=region-configurator) levert je de juiste commando's als je je dorp of stad invult (de "basis" set is voldoende)
-5. Stel een veilig admin wachtwoord in: `password jouwwachtwoord` (of knop onder Settings)
-6. En na **elke reboot**, synchroniseer de klok: `clock sync` (of knop onder Settings)
+5. En na **elke reboot**, synchroniseer de klok: `clock sync` (of knop onder Settings)
 
 Je kunt een deel van deze instellingen via de ["repeater setup" webpagina](config.meshcore.io) beheren over USB. Maar voor het meeste moet je toch inloggen via de MeshCore app met je companion node. Het standaard admin wachtwoord is "password" als je dit nog niet hebt gewijzigd. Na inloggen via de MeshCore app is er onderin een tab "Command Line", waar je bovenstaande commando's in kunt voeren. Een aantal instellingen (zoals advert intervallen, regions en de klok synchroniseren) kun je ook beheren via de "Settings" tab van de repeater.
 
