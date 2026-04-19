@@ -22,4 +22,4 @@ De Nederlandse mesh is behoorlijk druk. Doordat er heel veel nodes zijn die adve
 
 ## Extra instellingen voor Heltec v4 nodes
 
-De firmware voor de Heltec v4 is standaard zo ingesteld dat deze zich een beetje "inhoudt", en met ongeveer evenveel vermogen zendt als andere nodes. Mocht je het volledige zendvermogen willen benutten, dan kun je dat met het commando `set tx 22` in de "Command Line" tab van de repeater bewerkstelligen.
+De firmware voor de Heltec v4 is standaard zo ingesteld dat deze zich een beetje "inhoudt", en met ongeveer evenveel vermogen zendt als andere nodes. Mocht je het volledige zendvermogen willen benutten, dan kun je dat met het commando `set tx 22` bewerkstelligen.
