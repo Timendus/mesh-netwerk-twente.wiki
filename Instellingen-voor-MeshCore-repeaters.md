@@ -6,10 +6,11 @@ We adviseren deze instellingen, los van de radio preset:
    * Flood advert interval op minstens 50 uur: `set flood.advert.interval 50`
    * Zero hop interval op 240 minuten: `set advert.interval 240`
 4. Zet de nieuwste features aan:
-   * Gebruik 2-byte paths voor adverts: `set path.hash.mode 1`
    * Voorkom rondzingende packets: `set loop.detect minimal`
    * Beperk je zendtijd tot 10% duty cycle (wettelijk verplicht): `set dutycycle 10`
    * Stel de goede regions in voor jouw locatie: [deze website](https://dashboard-elburg.f3dp.nl/#tab=region-configurator) levert je de juiste commando's als je je dorp of stad invult (de "basis" set is voldoende)
+   * Gebruik 2-byte paths voor eigen adverts: `set path.hash.mode 1`
+   * Gebruik middelgrote region voor eigen adverts: `region default nl-ov`
 5. En na **elke reboot**, synchroniseer de klok: `clock sync`
 
 Je kunt een deel van deze instellingen via de ["repeater setup" webpagina](config.meshcore.io) beheren over USB. Maar voor het meeste moet je toch inloggen via de MeshCore app met je companion node. Het standaard admin wachtwoord is "password" als je dit nog niet hebt gewijzigd.
