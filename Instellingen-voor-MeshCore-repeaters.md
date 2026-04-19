@@ -9,7 +9,7 @@ We adviseren deze instellingen:
    * Gebruik 2-byte paths voor adverts: `set path.hash.mode 1`
    * Voorkom rondzingende packets: `set loop.detect minimal`
    * Beperk je zendtijd to 10% duty cycle (wettelijk verplicht): `set dutycycle 10`
-   * Stel de goede regions in: [deze website](https://dashboard-elburg.f3dp.nl/#tab=region-configurator) levert je de juiste commando's als je je dorp of stad invult (de "basis" set is voldoende)
+   * Stel de goede regions in voor jouw locatie: [deze website](https://dashboard-elburg.f3dp.nl/#tab=region-configurator) levert je de juiste commando's als je je dorp of stad invult (de "basis" set is voldoende)
 5. En na **elke reboot**, synchroniseer de klok: `clock sync`
 
 Je kunt een deel van deze instellingen via de ["repeater setup" webpagina](config.meshcore.io) beheren over USB. Maar voor het meeste moet je toch inloggen via de MeshCore app met je companion node. Het standaard admin wachtwoord is "password" als je dit nog niet hebt gewijzigd.
