@@ -4,17 +4,19 @@ MeshCore maakt onderscheid tussen "companion" nodes en "repeater" nodes. De eers
 
 Het maakt het leven makkelijk om er van elk één te flashen. Dan kun je beter trouble-shooten of je nodes goed werken en er gewoon niemand in de buurt is, of dat je iets verkeerd hebt ingesteld. Hang je repeater op zolder of liever nog op het dak en alles wat er op de mesh gebeurt wordt netjes herhaald voor je companion node in de woonkamer.
 
-In tegenstelling tot Meshtastic hoef je je geen zorgen te maken dat je met de rollen van je nodes je buren tot last bent. Een extra repeater toevoegen aan de mesh maakt deze alleen maar sterker.
+In tegenstelling tot Meshtastic hoef je je geen zorgen te maken dat je met de rollen van je nodes je buren tot last bent. Alleen: als er om je heen al plenty repeaters aanwezig zijn dan kun je het waarschijnlijk beter laten om er nog eentje extra toe te voegen. Elke repeater herhaalt elk ontvangen bericht. Meer (onnodige) repeaters per vierkante meter zorgt dus voor meer onnodig radioverkeer, waardoor er minder "airtime" overblijft voor berichten.
 
 # Instellingen
 
-We zitten voor MeshCore op de "EU/UK (Narrow)" preset. Zorg ervoor dat je je nodes reboot na het instellen van deze preset, anders wordt ze niet echt van kracht. Na elke reboot van een repeater moet je ook even de klok synchroniseren via de settings van de repeater.
+De instellingen voor de radio zijn voor het gemak georganiseerd in "presets". Daardoor hoe je niet handmatig een hele set aan parameters in te stellen. We zitten voor MeshCore op moment van schrijven op de "EU/UK (Narrow)" preset. Er is sprake van dat er binnenkort een eigen "Netherlands" preset komt, omdat het plan is om wat te wijzigen in de radio-instellingen. Mocht die nieuwe preset al bestaan wanneer je dit leest, dan kun je beter voor die preset kiezen. Na het instellen van de preset moet de node worden herstart, anders wordt deze niet van kracht.
 
-De firmware voor de Heltec v4 is standaard zo ingesteld dat deze zich een beetje "inhoudt", en met ongeveer evenveel vermogen zendt als andere nodes. Mocht je het volledige zendvermogen willen benutten, dan kun je dat met het commando `set tx 22` in de "Command Line" tab van de repeater bewerkstelligen.
+Zie voor de juiste instellingen voor een repeater het artikel [[Instellingen voor MeshCore repeaters]].
+
+# Hoe adverts werken
 
 Adverts zijn de manier waarop je aanwezigheid in de mesh wordt gedeeld met andere nodes. Flood Advert betekent dat alle repeaters dat bericht mogen herhalen, in tegenstelling tot een Zero-hop Advert die niet herhaald mag worden.
 
-Standaard sturen repeaters elke 3 uur een Zero-hop Advert en elke twaalf uur een Flood Advert. Tenzij de beheerder van de repeater dat anders heeft ingesteld. Companion nodes sturen alleen Adverts wanneer de gebruiker daarom vraagt. Het kan dus best even duren voordat je echt ziet wat er zich om je heen bevindt.
+Standaard sturen repeaters elke twaalf uur een Flood Advert. Tenzij de beheerder van de repeater dat netjes op 50+ heeft ingesteld. Companion nodes sturen alleen Adverts wanneer de gebruiker daarom vraagt. Het kan dus best een paar dagen duren voordat je echt ziet wat er zich om je heen bevindt.
 
 # Op de kaart zetten
 
