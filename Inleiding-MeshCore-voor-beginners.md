@@ -18,6 +18,10 @@ Adverts zijn de manier waarop je aanwezigheid in de mesh wordt gedeeld met ander
 
 Standaard sturen repeaters elke twaalf uur een Flood Advert. Tenzij de beheerder van de repeater dat netjes op 50+ heeft ingesteld. Companion nodes sturen alleen Adverts wanneer de gebruiker daarom vraagt. Het kan dus best een paar dagen duren voordat je echt ziet wat er zich om je heen bevindt.
 
+Wanneer je companion node adverts van andere nodes ontvangt worden deze standaard toegevoegd aan de contactenlijst. Dat vinden veel mensen geen prettig gedrag, omdat er nogal veel nodes in Nederland zijn. In de instellingen (onder "Contact Settings") kun je dit aanpassen. Je kunt dan handmatig gewenste nodes aan je contactenlijst toevoegen vanuit de "Discover contacts" lijst (onder de drie puntjes rechtsboven op de home pagina).
+
+Let op: twee companions kunnen alleen met elkaar chatten wanneer ze elkaar wederzijds in de contactenlijst hebben staan. Ook beheer je repeaters door erop te klikken vanuit je contactenlijst. Daarom is het relevant om je contactenlijst een beetje netjes te beheren.
+
 # Op de kaart zetten
 
 De MeshCore app kent twee kaarten; het tabblad "Map" rechts onderin de app waarin alle nodes verschijnen die je zelf hebt gezien op de mesh en de "Internet Map" die je kunt bereiken via het hoofdmenu (drie stipjes rechtsboven). Wanneer je een positie instelt voor je nodes dan verschijnen deze automatisch op de eerste kaart, maar niet op de Internet Map.
