@@ -1,0 +1,23 @@
+We adviseren deze instellingen:
+
+1. Gebruik de **nieuwste firmware** (minstens 1.15)
+2. Stel goede advert intervallen in:
+   * Flood advert interval op minstens 50 uur: `set flood.advert.interval 50` (of knop onder Settings)
+   * Zero hop interval op 240 minuten: `set advert.interval 240` (of knop onder Settings)
+3. Zet de nieuwste features aan:
+   * Gebruik 2-byte paths voor adverts: `set path.hash.mode 1`
+   * Voorkom rondzingende packets: `set loop.detect minimal`
+   * Beperk je zendtijd to 10% duty cycle (wettelijk verplicht): `set dutycycle 10`
+   * Stel relevante regions in, zie regions
+5. Stel een veilig admin wachtwoord in: `password jouwwachtwoord` (of knop onder Settings)
+6. En na **elke reboot**, synchroniseer de klok: `clock sync` (of knop onder Settings)
+
+Je kunt een deel van deze instellingen via de ["repeater setup" webpagina](config.meshcore.io) beheren over USB. Maar voor het meeste moet je toch inloggen via de MeshCore app met je companion node. Het standaard admin wachtwoord is "password" als je dit nog niet hebt gewijzigd. Na inloggen via de MeshCore app is er onderin een tab "Command Line", waar je bovenstaande commando's in kunt voeren. Een aantal instellingen (zoals advert intervallen, regions en de klok synchroniseren) kun je ook beheren via de "Settings" tab van de repeater.
+
+## De gedachte achter deze instellingen
+
+De Nederlandse mesh is behoorlijk druk. Doordat er heel veel nodes zijn die adverts verzenden en inmiddels ook behoorlijk veel gebruikers die aan het chatten zijn zitten de radiogolven regelmatig aardig vol. Dat maakt de mesh minder betrouwbaar en minder prettig in gebruik. Daarom stellen we de repeater zo in dat deze zelf weinig verkeer veroorzaakt en ook zijn best doet om nodeloos verkeer van anderen te beperken.
+
+## Extra instellingen voor Heltec v4 nodes
+
+De firmware voor de Heltec v4 is standaard zo ingesteld dat deze zich een beetje "inhoudt", en met ongeveer evenveel vermogen zendt als andere nodes. Mocht je het volledige zendvermogen willen benutten, dan kun je dat met het commando `set tx 22` in de "Command Line" tab van de repeater bewerkstelligen.
