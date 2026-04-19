@@ -1,4 +1,4 @@
-We adviseren deze instellingen:
+We adviseren deze instellingen, los van de radio preset:
 
 1. Gebruik de **nieuwste firmware** (minstens 1.15)
 2. Stel een veilig admin wachtwoord in: `password jouwwachtwoord`
@@ -8,7 +8,7 @@ We adviseren deze instellingen:
 4. Zet de nieuwste features aan:
    * Gebruik 2-byte paths voor adverts: `set path.hash.mode 1`
    * Voorkom rondzingende packets: `set loop.detect minimal`
-   * Beperk je zendtijd to 10% duty cycle (wettelijk verplicht): `set dutycycle 10`
+   * Beperk je zendtijd tot 10% duty cycle (wettelijk verplicht): `set dutycycle 10`
    * Stel de goede regions in voor jouw locatie: [deze website](https://dashboard-elburg.f3dp.nl/#tab=region-configurator) levert je de juiste commando's als je je dorp of stad invult (de "basis" set is voldoende)
 5. En na **elke reboot**, synchroniseer de klok: `clock sync`
 
@@ -18,8 +18,8 @@ Na inloggen via de MeshCore app is er onderin een tab "Command Line", waar je bo
 
 ## De gedachte achter deze instellingen
 
-De Nederlandse mesh is behoorlijk druk. Doordat er heel veel nodes zijn die adverts verzenden en inmiddels ook behoorlijk veel gebruikers die aan het chatten zijn zitten de radiogolven regelmatig aardig vol. Dat maakt de mesh minder betrouwbaar en minder prettig in gebruik. Daarom stellen we de repeater zo in dat deze zelf weinig verkeer veroorzaakt en ook zijn best doet om nodeloos verkeer van anderen te beperken.
+De Nederlandse mesh is behoorlijk druk. Doordat er heel veel nodes zijn die adverts verzenden en inmiddels ook behoorlijk veel gebruikers die aan het chatten zijn zitten de radiogolven regelmatig aardig vol. Dat maakt de mesh minder betrouwbaar en minder prettig in gebruik. Daarom stellen we de repeater zo in dat deze zelf weinig verkeer veroorzaakt en ook zijn best doet om nodeloos verkeer van anderen te beperken. De regions stellen mensen ook weer in staat om effectiever hun eigen verkeer te beperken.
 
-## Extra instellingen voor Heltec v4 nodes
+## Zendvermogen van Heltec v4 nodes
 
 De firmware voor de Heltec v4 is standaard zo ingesteld dat deze zich een beetje "inhoudt", en met ongeveer evenveel vermogen zendt als andere nodes. Mocht je het volledige zendvermogen willen benutten, dan kun je dat met het commando `set tx 22` bewerkstelligen.
