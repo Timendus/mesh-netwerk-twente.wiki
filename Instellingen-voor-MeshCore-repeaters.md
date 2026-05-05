@@ -23,6 +23,8 @@ De Nederlandse mesh is behoorlijk druk. Doordat er heel veel nodes zijn die adve
 
 Daarom stellen we de repeater zo in dat deze zelf weinig verkeer veroorzaakt en ook zijn best doet om nodeloos verkeer van anderen te beperken. De regions stellen gebruikers van onze repeater ook weer in staat om effectiever hun eigen verkeer te beperken.
 
+Dit lijstje is een versimpeling met bijbehorende commando's van de [eerste zes suggesties van Woodwar.com](https://settings.woodwar.com/nl/) voor de switch naar SF7/CR5.
+
 ## Zendvermogen van Heltec v4 nodes
 
 De firmware voor de Heltec v4 is standaard zo ingesteld dat deze zich een beetje "inhoudt", en met ongeveer evenveel vermogen zendt als andere nodes. Mocht je het volledige zendvermogen willen benutten, dan kun je dat met het commando `set tx 22` bewerkstelligen.
